@@ -36,6 +36,62 @@ class Home extends StatelessWidget{
         backgroundColor: Colors.greenAccent,
 
       ),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          
+         CircleAvatar(
+          
+          radius: 65,
+          backgroundColor: Colors.green,
+        child: CircleAvatar(
+          radius: 60,
+    backgroundImage: AssetImage('assets/robot.jpg'),
+  ),
+),
+
+          Text("Njogu",
+            style: TextStyle(
+            fontSize: 22.0,
+            color: Colors.white
+          ),
+          ),
+          SizedBox(height: 10),
+          Text("Kelvin",
+            style: TextStyle(
+            fontSize: 25.0,
+            color: Colors.white
+          ),
+        
+          ),
+          SizedBox(height: 10),
+          Text("Role:APP dev & ML",
+            style: TextStyle(
+            fontSize: 20.0,
+            color: Colors.white
+          ),
+          ),
+          Row(
+            children: [
+              Icon(
+                Icons.email,
+                color: Colors.white,
+
+              ),
+              SizedBox(width: 10),
+              Text("kelvinthairunjogu@gmail.com",
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: 10
+              ),
+              )
+            ],
+          )
+
+
+        ],
+
+      ),
     );
   }
 }
